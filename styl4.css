@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#baner {
+    background-color: rgb(220, 220, 220);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#lewy, #prawy {
+    background-color: rgb(255, 127, 80);
+    color: white;
+    width: 50%;
+    height: 410px;
+    float: left;
+    text-align: center;
+}
+
+#glowny {
+    clear: both;
+    text-align: center;
+    margin: 20px;
+}
+
+#stopka {
+    clear: both;
+    display: flex;
+}
+
+#stopka-lewa, #stopka-prawa {
+    background-color: rgb(255, 127, 80);
+    color: white;
+    width: 50%;
+    height: 100px;
+    text-align: center;
+}
+
+table, th, td {
+    border: 1px solid rgb(255, 127, 80);
+    border-collapse: collapse;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+}
+
+a {
+    color: white;
+}
